@@ -1,0 +1,12 @@
+{
+  "name": "ree",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome / Edge 扩展复刻技能集",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-skills.mjs",
+    "list": "node scripts/list-skills.mjs"
+  }
+}
